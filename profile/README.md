@@ -22,21 +22,21 @@ These are connected areas of an evolving body of work. Public demonstrations inc
 ## Team development activity
 
 <!-- ACTIVITY:START -->
-![PKT Federation continuous team development history](https://raw.githubusercontent.com/PKT-Federation/.github/main/profile/assets/activity-all-time.svg?v=bf5695d70b0eb69e)
+![PKT Federation continuous team development history](https://raw.githubusercontent.com/PKT-Federation/.github/main/profile/assets/activity-all-time.svg?v=32fe3ded036ebf2e)
 
 | Period | Team non-merge commits | Active days | Private repositories with activity |
 | --- | ---: | ---: | ---: |
-| All retained history | 12,065 | 424 | 65 |
-| Past 12 months | 11,644 | 318 | 54 |
+| All retained history | 12,154 | 425 | 65 |
+| Past 12 months | 11,729 | 318 | 54 |
 
-**Last 30 calendar days:** 1,617 commits. **Snapshot:** 2026-12-03 15:53:51 UTC.
+**Last 30 calendar days:** 1,557 commits. **Snapshot:** 2026-12-04 21:30:17 UTC.
 
 <details>
 <summary>Year-by-year totals</summary>
 
 | Calendar year (UTC) | Team non-merge commits | Active days | Private repositories with activity |
 | --- | ---: | ---: | ---: |
-| 2026 (year to date) | 11,475 | 292 | 54 |
+| 2026 (year to date) | 11,564 | 293 | 54 |
 | 2025 | 557 | 120 | 20 |
 | 2024 | 33 | 12 | 4 |
 
@@ -47,7 +47,7 @@ Yearly commits and active days sum to the all-time totals. A repository can be a
 <details>
 <summary>How these statistics are counted</summary>
 
-The chart spans 2024-10-31 through 2026-12-03, showing all qualifying development history still reachable from the default and development branches of accessible private, non-fork organization repositories. The past-12-month totals cover 2025-12-04 through 2026-12-03. Retained history can predate the GitHub organization; deleted or otherwise unavailable history is not included.
+The chart spans 2024-10-31 through 2026-12-04, showing all qualifying development history still reachable from the default and development branches of accessible private, non-fork organization repositories. The past-12-month totals cover 2025-12-05 through 2026-12-04. Retained history can predate the GitHub organization; deleted or otherwise unavailable history is not included.
 
 Only aggregate counts are public. Code, private repository identities, and individual commit details remain confidential. Contributions across all author identities are included, including unlinked identities and AI-assisted work. Identical commits appearing on multiple branches or repositories count once. Dates use recorded committer timestamps in UTC; the current day is partial.
 

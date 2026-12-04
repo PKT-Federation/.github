@@ -1,14 +1,13 @@
 {
   "scope": "organization",
-  "windowStart": "2025-12-04T00:00:00Z",
-  "asOf": "2026-12-03T15:53:51Z",
-  "commits": 11644,
+  "windowStart": "2025-12-05T00:00:00Z",
+  "asOf": "2026-12-04T21:30:17Z",
+  "commits": 11729,
   "activeDays": 318,
   "activeRepositories": 54,
-  "commitsLast30Days": 1617,
-  "latestCommitDate": "2026-12-03",
+  "commitsLast30Days": 1557,
+  "latestCommitDate": "2026-12-04",
   "daily": {
-    "2025-12-04": 4,
     "2025-12-05": 13,
     "2025-12-06": 7,
     "2025-12-07": 5,
@@ -325,13 +324,14 @@
     "2026-11-30": 99,
     "2026-12-01": 93,
     "2026-12-02": 90,
-    "2026-12-03": 32
+    "2026-12-03": 60,
+    "2026-12-04": 61
   },
   "coverage": "Default and development branches of accessible private, non-fork organization repositories",
   "knownBotCommitsExcluded": 100,
   "allTime": {
-    "commits": 12065,
-    "activeDays": 424,
+    "commits": 12154,
+    "activeDays": 425,
     "activeRepositories": 65,
     "firstCommitDate": "2024-10-31",
     "years": [
@@ -349,8 +349,8 @@
       },
       {
         "year": 2026,
-        "commits": 11475,
-        "activeDays": 292,
+        "commits": 11564,
+        "activeDays": 293,
         "activeRepositories": 54
       }
     ],
@@ -778,7 +778,8 @@
       "2026-11-30": 99,
       "2026-12-01": 93,
       "2026-12-02": 90,
-      "2026-12-03": 32
+      "2026-12-03": 60,
+      "2026-12-04": 61
     }
   }
 }
