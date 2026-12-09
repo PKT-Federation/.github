@@ -22,14 +22,14 @@ These are connected areas of an evolving body of work. Public demonstrations inc
 ## Team development activity
 
 <!-- ACTIVITY:START -->
-![PKT Federation continuous team development history](https://raw.githubusercontent.com/PKT-Federation/.github/main/profile/assets/activity-all-time.svg?v=3ac922fb6916dcd6)
+![PKT Federation continuous team development history](https://raw.githubusercontent.com/PKT-Federation/.github/main/profile/assets/activity-all-time.svg?v=151ad66b1b49ab2a)
 
 | Period | Team non-merge commits | Active days | Private repositories with activity |
 | --- | ---: | ---: | ---: |
 | All retained history | 12,186 | 428 | 65 |
-| Past 12 months | 11,732 | 317 | 54 |
+| Past 12 months | 11,721 | 316 | 54 |
 
-**Last 30 calendar days:** 1,346 commits. **Snapshot:** 2026-12-08 02:59:34 UTC.
+**Last 30 calendar days:** 1,242 commits. **Snapshot:** 2026-12-09 00:07:47 UTC.
 
 <details>
 <summary>Year-by-year totals</summary>
@@ -47,7 +47,7 @@ Yearly commits and active days sum to the all-time totals. A repository can be a
 <details>
 <summary>How these statistics are counted</summary>
 
-The chart spans 2024-10-31 through 2026-12-08, showing all qualifying development history still reachable from the default and development branches of accessible private, non-fork organization repositories. The past-12-month totals cover 2025-12-09 through 2026-12-08. Retained history can predate the GitHub organization; deleted or otherwise unavailable history is not included.
+The chart spans 2024-10-31 through 2026-12-09, showing all qualifying development history still reachable from the default and development branches of accessible private, non-fork organization repositories. The past-12-month totals cover 2025-12-10 through 2026-12-09. Retained history can predate the GitHub organization; deleted or otherwise unavailable history is not included.
 
 Only aggregate counts are public. Code, private repository identities, and individual commit details remain confidential. Contributions across all author identities are included, including unlinked identities and AI-assisted work. Identical commits appearing on multiple branches or repositories count once. Dates use recorded committer timestamps in UTC; the current day is partial.
 
