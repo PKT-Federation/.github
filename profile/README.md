@@ -22,21 +22,21 @@ These are connected areas of an evolving body of work. Public demonstrations inc
 ## Team development activity
 
 <!-- ACTIVITY:START -->
-![PKT Federation continuous team development history](https://raw.githubusercontent.com/PKT-Federation/.github/main/profile/assets/activity-all-time.svg?v=5059170a968f38db)
+![PKT Federation continuous team development history](https://raw.githubusercontent.com/PKT-Federation/.github/main/profile/assets/activity-all-time.svg?v=17f3ee51ba01c184)
 
 | Period | Team non-merge commits | Active days | Private repositories with activity |
 | --- | ---: | ---: | ---: |
-| All retained history | 13,159 | 437 | 65 |
-| Past 12 months | 12,633 | 318 | 54 |
+| All retained history | 13,242 | 437 | 65 |
+| Past 12 months | 12,716 | 318 | 54 |
 
-**Last 30 calendar days:** 1,690 commits. **Snapshot:** 2026-12-16 06:34:58 UTC.
+**Last 30 calendar days:** 1,773 commits. **Snapshot:** 2026-12-16 21:46:16 UTC.
 
 <details>
 <summary>Year-by-year totals</summary>
 
 | Calendar year (UTC) | Team non-merge commits | Active days | Private repositories with activity |
 | --- | ---: | ---: | ---: |
-| 2026 (year to date) | 12,569 | 305 | 54 |
+| 2026 (year to date) | 12,652 | 305 | 54 |
 | 2025 | 557 | 120 | 20 |
 | 2024 | 33 | 12 | 4 |
 
